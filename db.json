@@ -1,0 +1,32 @@
+{
+  "companies": [
+    {
+      "cnpj": "12345678000100",
+      "razao_social": "Arkmeds Tecnologia",
+      "nome_fantasia": "Arkmeds",
+      "estado": "SP",
+      "municipio": "Guarulhos",
+      "rendimento": 1200000
+    },
+    {
+      "cnpj": "98765432000199",
+      "razao_social": "Clinica Vida",
+      "nome_fantasia": "Vida Saúde",
+      "estado": "RJ",
+      "municipio": "Niterói",
+      "rendimento": 850000
+    },
+    {
+      "id": "b84d",
+      "cnpj": "12345645646546",
+      "razao_social": "Teste",
+      "nome_fantasia": "EmpresaTeste",
+      "cep": "12345678",
+      "estado": "SP",
+      "municipio": "São Paulo",
+      "logradouro": "Rua Teste",
+      "numero": 1234,
+      "complemento": "0"
+    }
+  ]
+}
